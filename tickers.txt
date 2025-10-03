@@ -1,0 +1,3 @@
+@"
+Insert Tickers Here
+"@ | Set-Content tickers.txt
